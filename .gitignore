@@ -1,0 +1,7 @@
+pycache/
+*.pyc
+*.pt
+*.tiff
+*.tif
+.DS_Store
+Thumbs.db
